@@ -4,6 +4,7 @@ Running a shop
 - [Products](Adding-and-editing-products)
 - [Orders](Handling-orders)
 - [Discount codes](Discount-codes)
+- [Themes and downloads](Selling-themes-and-downloads)
 - [Accounts and groups](Customer-accounts-and-groups)
 - [Privacy and exports](Privacy-and-exports)
 

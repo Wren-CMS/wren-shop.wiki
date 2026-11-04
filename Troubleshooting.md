@@ -45,6 +45,12 @@ If you've forgotten the admin password completely, whoever has access to the hos
 
 They need to be **signed in**, and their **email confirmed** (the customer's page in the admin shows "Confirmed"). Also check they're in the group under **Customers**.
 
+## A customer says their site shows "Theme not licensed for this domain"
+
+- Their licence's website, in their account, must match the site exactly (`www.` doesn't matter).
+- After choosing or changing the website, they need to press **Get licence** in Wren's admin on that site (**Settings → Theme licence**). Wren's own message there says what's wrong.
+- Check the licence isn't cancelled (**Customers → Licences**), for example after a refund.
+
 ## Something else
 
 Note what you did and what the page said, and contact the person who set up your shop.
