@@ -1,6 +1,6 @@
 ## Exporting orders to a spreadsheet
 
-**Orders → Export CSV**:
+**Orders → Export**:
 - Choose the dates (UK dates of when orders were placed). It starts on last month.
 - **Which orders**: paid and refunded orders (your sales), or all orders including unpaid and cancelled.
 - **What**:
@@ -45,4 +45,4 @@ A customer can delete their own account from their account page at any time. The
 
 The shop sets only cookies it needs to work (the basket and sign-in), so no cookie banner is needed for the shop.
 
-Your **privacy notice** should say what you collect (names, addresses, email, phone, order details), why (to fulfil orders), who else sees it (PayPal for card or PayPal payments; your email provider) and how long you keep it. Link it in **Settings → Terms, returns and privacy**.
+Your **privacy notice** should say what you collect (names, addresses, email, phone, order details), why (to fulfil orders), who else sees it (PayPal for card or PayPal payments; your email provider) and how long you keep it. Link it in **Settings → Business and VAT**, Terms, returns and privacy.

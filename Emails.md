@@ -12,7 +12,7 @@ The shop sends its own emails through your email provider (SMTP). Set it up unde
 
 **To you** (at the new-order address)
 - Every new order
-- Low stock (if switched on in **Settings → Low stock**)
+- Low stock (if switched on in **Settings → Shop**, Low stock)
 - A payment PayPal took on an order that had been cancelled
 
 Emails are sent just after the page has loaded, so a slow mail server never slows a customer down.
@@ -30,7 +30,7 @@ You need these from your email provider or host:
 
 Press **Save email**. The shop signs in to your mail server straight away and tells you if it worked. Then use **Send a test email** and check it arrives (and isn't in spam).
 
-Customers who reply to an email reach your **business email** (set in **Settings → Your business**).
+Customers who reply to an email reach your **business email** (set in **Settings → Business and VAT**).
 
 ## When an email doesn't go
 

@@ -3,7 +3,7 @@
 The shop copies your site's look and menu from Wren. If it shows a plain version, with just Home and Shop in the menu:
 
 1. **Open the shop admin once.** The shop learns its own web address from your visit, and only copies the look after that. This is needed after installing, and after upgrading from 0.12.0 or earlier.
-2. Still plain? Go to **Settings → Look of the shop**. A note there says why the look couldn't be copied, for example that your site sent the shop to a different address. If it's that, set the right address under **Settings → Web address**.
+2. Still plain? Go to **Settings → Advanced**, Look of the shop. A note there says why the look couldn't be copied, for example that your site sent the shop to a different address. If it's that, set the right address under **Settings → Advanced**, Web address.
 3. Changed your Wren theme or menu? Press **Refresh look** to update the shop straight away (otherwise it updates within 10 minutes).
 
 ## A red box says the shop's private data can be downloaded
@@ -25,9 +25,9 @@ The message says why. The most common reason is **not enough balance** in your P
 ## The basket says checkout isn't available
 
 It says why underneath:
-- **"isn't switched on in the demo"**: turn off **Settings → Demo mode**.
+- **"isn't switched on in the demo"**: turn off demo mode under **Settings → Shop**.
 - **"isn't taking orders online just yet"**: no payment method is set up (**Settings → Payments**).
-- **"Delivery prices aren't set up yet"**: set a delivery price (**Settings → Postage and collection**).
+- **"Delivery prices aren't set up yet"**: set a delivery price (**Settings → Delivery**).
 - **"isn't taking orders online just now"**: the private data warning above.
 
 ## A customer can't sign in
@@ -49,7 +49,7 @@ They need to be **signed in**, and their **email confirmed** (the customer's pag
 
 - Their licence's website, in their account, must match the site exactly (`www.` doesn't matter).
 - After choosing or changing the website, they need to press **Get licence** in Wren's admin on that site (**Settings → Theme licence**). Wren's own message there says what's wrong.
-- Check the licence isn't cancelled (**Customers → Licences**), for example after a refund.
+- Check the licence isn't cancelled (**Customers → Downloads and licences**), for example after a refund.
 
 ## Something else
 

@@ -11,7 +11,7 @@ With accounts on, the shop shows a **Sign in** link. Customers can:
 
 **Confirming the email address.** New accounts get an email with a confirmation link. Once they confirm (signed in, pressing the confirm button), any earlier guest orders with that email appear in their account. Until then, nobody can see orders just by registering someone else's email.
 
-Switch accounts on or off under **Settings → Customer accounts**. Switching off keeps existing accounts but stops people signing in. Accounts need [email](Emails) set up for confirmations and password resets.
+Switch accounts on or off under **Settings → Shop**, Customer accounts. Switching off keeps existing accounts but stops people signing in. Accounts need [email](Emails) set up for confirmations and password resets.
 
 ### In the admin
 
@@ -27,10 +27,10 @@ A group gives a set of customers their own discount, for example resellers getti
 
 ### Making a group
 
-**Customers → Customer groups → Add a group**:
+**Customers → Groups → Add a group**:
 - **Name**: customers in the group see it, for example "Reseller price".
 - **Discount on everything**: for example 25%.
-- **Different rates for some categories** (optional): leave a category empty to use the main rate, put 0 to keep a category at full price, or set its own rate. To discount only certain categories, set the main rate to 0 and fill in just those.
+- **Different rates for some categories** (optional): leave a category empty to use the main rate (or the rate of the category it sits in), put 0 to keep a category at full price, or set its own rate. To discount only certain categories, set the main rate to 0 and fill in just those. A rate on a category also covers the [categories inside it](Categories).
 
 ### Putting a customer in a group
 
@@ -40,6 +40,6 @@ Open the customer in **Customers**, choose the group from the drop-down and pres
 
 Once they're **signed in and their email is confirmed**, they see their price across the whole shop, for example "£9.00 ~~£12.00~~ Reseller price". Their basket and checkout show a "Reseller prices" line, and so do their emails and order. Everyone else sees normal prices, and nothing shows that groups exist.
 
-If they also have a discount code, they get whichever gives the lower total, and they're told why.
+If they also have a discount code, or a product is [on sale](Adding-and-editing-products#sale-prices), they get whichever gives the lower price, never two at once, and they're told why.
 
 The discount comes off the goods, not delivery. Deleting a group puts its customers back on normal prices; past orders keep their group line.

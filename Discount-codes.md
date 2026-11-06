@@ -27,7 +27,7 @@ The basket shows a **Discount code** box whenever a code is switched on. The dis
 - If the basket is below a code's minimum spend, the code is saved and applies once they've added enough.
 - If a code stops working (switched off, expired, used up), it comes off with a note saying why.
 - Only one code per order.
-- A customer with [group prices](Customer-accounts-and-groups) gets whichever saves them more, their group price or the code, never both.
+- A code is worked out on full prices. A customer with [group prices](Customer-accounts-and-groups), or a basket with [sale prices](Adding-and-editing-products#sale-prices), gets whichever works out cheaper: the code, or the group and sale prices. Never both.
 - Someone guessing codes is paused after 20 wrong tries in an hour.
 
 ## Keeping track

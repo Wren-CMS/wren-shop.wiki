@@ -19,7 +19,7 @@ You're now signed in. The admin opens with a **Getting ready** reminder, which i
 
 ## The Getting ready checklist
 
-Find it under **Settings → Getting ready checklist**. It ticks off what a shop needs before it takes real orders:
+Find it under **Settings → Getting ready**. It ticks off what a shop needs before it takes real orders:
 
 **Essentials**
 - Business name, email and address (UK law expects online sellers to show these)
@@ -49,7 +49,9 @@ Each item that isn't done says why it matters and has a **Do it** link to the ri
 3. Open the shop once. Any database changes happen by themselves.
 4. **Open the shop admin once.** The shop learns its own web address from your signed-in visit. Until then it uses a plain version of your theme and doesn't send emails. (This applies when upgrading from 0.12.0 or earlier.)
 
-The shop's version number shows at the bottom of Settings, and in the footer of shop pages unless you've hidden it.
+The shop's version number shows at the bottom of **Settings → Advanced**, and in the footer of shop pages unless you've hidden it.
+
+**Upgrading to 1.2** needs nothing more: your products, categories, orders and customers are kept as they are, and the new features (categories inside categories, SKUs, sale prices, backorders, import and export, search and invoices) are there to use when you want them.
 
 ## Servers that aren't Apache or LiteSpeed
 
@@ -65,4 +67,4 @@ Then press **Check again** on the warning.
 
 ## Behind Cloudflare or another proxy
 
-Set **Settings → Proxy or CDN**, or the shop sees every visitor as the proxy. See the [Settings reference](Settings-reference#proxy-or-cdn).
+Set **Settings → Advanced**, Proxy or CDN,, or the shop sees every visitor as the proxy. See the [Settings reference](Settings-reference#proxy-or-cdn).

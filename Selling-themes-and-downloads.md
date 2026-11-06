@@ -4,7 +4,7 @@ Downloads are UK-only, like the rest of the shop: customers give a UK billing ad
 
 ## Adding a download
 
-On a product's page (**Products → + Add product**, or an existing product), open **Download**:
+On a product's page (**Products → Add a product**, or an existing product), open **Download**:
 
 1. Tick **This is a download, not something to post**.
 2. Choose the **file** (a `.zip`) and give it a **version**, like `1.0`.
@@ -50,7 +50,7 @@ Only themes marked as licensed are checked. People's own themes, free themes and
 
 ### Managing licences
 
-**Customers → Licences** lists every download and licence; search by key, website, email or product. Open one to:
+**Customers → Downloads and licences** lists every download and licence; search by key, website, email or product. Open one to:
 
 - **Change website** for a customer
 - **Extend updates**, for example as a goodwill gesture
@@ -65,7 +65,7 @@ A download that people have bought can't be deleted (they still need it). Hide i
 
 ## Your shop's signing key
 
-The shop signs every licence with a private key it made for itself on your server, which never leaves it. Wren checks licences with the matching **public key**, built into Wren. You'll find it under **Settings → Theme licences**.
+The shop signs every licence with a private key it made for itself on your server, which never leaves it. Wren checks licences with the matching **public key**, built into Wren. You'll find it under **Settings → Advanced**, Theme licences.
 
 Licensed themes need PHP's **sodium** extension, on your shop's server and on the sites using the themes. Most hosts have it; if not, Settings says so.
 
