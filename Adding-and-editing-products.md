@@ -37,14 +37,27 @@ Either way, each order records how many of each item were on backorder, shown on
 
 ## Options (sizes, colours and so on)
 
-A product can have one set of choices, for example *Size: Small, Medium, Large*.
+A product can have one set of choices, for example *Size: Small, Medium, Large*, or two, for example *Colour* and *Size*, where each row is one combination (*Red, Large*).
 
-1. On the product page, open **Options** and fill in **Option name** (for example `Size`).
-2. Add a row for each choice. Each choice can have **its own price** (leave empty to use the product's price), a **sale price** (if it has a price of its own), **its own stock** and **its own SKU**.
-3. Need more rows? Save, and three more empty ones appear.
-4. To remove a choice, clear its name and save.
+1. On the product page, open **Options** and fill in **Option name** (for example `Size`), and a **Second option** if there is one (for example `Colour`).
+2. Add a row for each choice (or each combination). Each can have **its own price** (leave empty to use the product's price), a **sale price** (if it has a price of its own), **its own stock** and **its own SKU**.
+3. With a second option, **Make the combinations** saves typing: put each option's values in the two boxes, separated by commas (`S, M, L` and `Red, Blue`), and every pair not already there is added as a row. Fill in any prices and stock, then save.
+4. Untick **On** for a combination you don't make (a red XXL, say): it stays in the table but can't be bought.
+5. Need more rows? Save, and three more empty ones appear. To remove a choice, clear its name and save.
 
-With options, stock is counted for each choice rather than for the product. Customers must pick a choice before adding to the basket. Choices that have sold out are greyed out; a choice on backorder says so.
+With options, stock is counted for each choice rather than for the product. Customers must pick before adding to the basket. With two options they get two menus; a combination that's sold out or switched off is greyed out once the other is chosen, and the price and SKU follow the combination. A choice on backorder says so.
+
+## Weight
+
+Once a [delivery method is priced by weight](Delivery#pricing-by-weight), the product form has a **Weight** box (in kg, packed, like `0.5`), and the Options table a weight column for choices that weigh something different (leave it empty to use the product's).
+
+## Group prices
+
+With [customer groups](Customer-accounts-and-groups), **Group prices** gives each group a box for a fixed price on this product (and on each choice with a price of its own). Leave it empty to use the group's discount. See [Trade accounts](Trade-accounts#fixed-trade-prices).
+
+## Related products
+
+The product page shows **You might also like** underneath: up to 8 products you choose, or, if you choose none, others from the same category. Open **Related products** and type their SKUs or web addresses, separated by commas, in the order to show them (suggestions appear as you type). Hidden products never show.
 
 ## Finding a product
 
@@ -52,7 +65,7 @@ With options, stock is counted for each choice rather than for the product. Cust
 
 - **Search** by name, web address or SKU (including the SKUs of a product's choices).
 - **Category**: a category and everything inside it.
-- **Show**: in the shop, hidden, low or sold out, sold out, on backorder, or on sale.
+- **Show**: in the shop, hidden, low or sold out, sold out, on backorder, on sale, or (when delivery is priced by weight) no weight.
 
 ## Changing stock quickly
 
@@ -63,12 +76,12 @@ Products marked **Sold out**, **Low stock**, **On backorder** or **Sale** stand 
 ## Copying and deleting
 
 Below the form:
-- **Duplicate** makes a copy, handy for similar products. The copy starts hidden so you can change it first. It keeps the categories and sale price but not the SKUs, which must be different.
+- **Duplicate** makes a copy, handy for similar products. The copy starts hidden so you can change it first. It keeps the categories, sale price, group prices and related products, but not the SKUs, which must be different.
 - **Delete** removes the product and its photos for good. Past orders keep their own record of what was bought, so they're not affected.
 
 ## Photos on a product
 
-On an existing product you can add more photos, choose which is the main one, change their order and remove any.
+On an existing product you can add more photos, choose which is the main one, change their order and remove any. For lots of products at once, see [Importing photos](Importing-photos).
 
 ## The product's web address
 

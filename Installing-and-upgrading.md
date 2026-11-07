@@ -53,6 +53,8 @@ The shop's version number shows at the bottom of **Settings → Advanced**, and 
 
 **Upgrading to 1.2** needs nothing more: your products, categories, orders and customers are kept as they are, and the new features (categories inside categories, SKUs, sale prices, backorders, import and export, search and invoices) are there to use when you want them.
 
+**Upgrading to 1.3** is the same: everything is kept, and a shop with one delivery price looks exactly as it did. The new features ([two options](Adding-and-editing-products#options-sizes-colours-and-so-on), [delivery methods and zones](Delivery), [trade accounts](Trade-accounts), [photo import](Importing-photos), [moving from WooCommerce](Moving-from-WooCommerce), related products and [reports](Reports)) are there to use when you want them. If your site is behind Cloudflare with **Proxy or CDN: Cloudflare** switched on, upgrade as soon as you can: earlier versions showed an error page with that setting on.
+
 ## Servers that aren't Apache or LiteSpeed
 
 The shop keeps its database in `shop/data/` and protects it with `.htaccess` files. Apache and LiteSpeed obey those; **nginx ignores them**. The shop checks for this itself: if its database can be downloaded, every admin page shows a red warning, and the shop stops taking orders until it's fixed.
@@ -67,4 +69,4 @@ Then press **Check again** on the warning.
 
 ## Behind Cloudflare or another proxy
 
-Set **Settings → Advanced**, Proxy or CDN,, or the shop sees every visitor as the proxy. See the [Settings reference](Settings-reference#proxy-or-cdn).
+Set **Settings → Advanced**, Proxy or CDN,, or the shop sees every visitor as the proxy. See the [Settings reference](Settings-reference#advanced).

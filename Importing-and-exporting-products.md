@@ -4,7 +4,7 @@ Find it under **Products → Import and export**.
 
 ## Exporting
 
-**Download products (CSV)** gives you every product as a spreadsheet that opens in Excel, Numbers or Google Sheets: one row per product, or one row per choice for a product with options (sizes, say).
+**Download products (CSV)** gives you every product as a spreadsheet that opens in Excel, Numbers or Google Sheets: one row per product, or one row per choice for a product with options (sizes, say, or each combination of colour and size).
 
 ## Importing
 
@@ -43,9 +43,16 @@ Only the columns you need have to be there, in any order.
 | `main_category` | A path like `Cars > SRX2 > Spares`. Categories that don't exist yet are made, up to three levels. |
 | `categories` | Other categories it shows in, separated by `\|`. |
 | `option_name`, `choice`, `choice_sku`, `choice_price`, `choice_sale_price` | For a product with options, one row per choice, each repeating the product's own columns. Leave `choice_price` empty for the product's price. |
+| `option2_name`, `choice2` | A [second option](Adding-and-editing-products#options-sizes-colours-and-so-on), like Colour as well as Size: each row is one combination. |
+| `choice_active` | `1` to sell that choice, `0` to switch it off (a combination you don't make). |
+| `weight`, `choice_weight` | Weight in kg, like `0.5`, for [delivery priced by weight](Delivery#pricing-by-weight). A choice's own weight, if it differs. |
+| `group_prices` | [Fixed prices for customer groups](Trade-accounts#fixed-trade-prices), like `Trade=8.50 \| Reseller=9`. On a choice's row, for that choice. |
+| `photos` | Photo web addresses, separated by `\|`, fetched after the import: see [Importing photos](Importing-photos). |
+| `old_url` | The product's address in your old shop, like `/product/wishbone-front/`, for [redirects](Moving-from-WooCommerce#4-redirect-the-old-addresses). |
+| `related` | Up to 8 [related products](Adding-and-editing-products#related-products), by SKU or web address, separated by `\|`. |
 | `description` | As in the product form. |
 
-Photos aren't part of the file; add them in the admin.
+Photos can come in by web address (the `photos` column), or as a zip: see [Importing photos](Importing-photos).
 
 ### Spreadsheet tips
 
@@ -56,14 +63,4 @@ Photos aren't part of the file; add them in the admin.
 
 ## Moving from WooCommerce
 
-The release includes `tools/woo-to-wren.php`, which turns a WooCommerce product export into a Wren Shop import file:
-
-1. In WordPress, go to **Products → Export**, export all columns and all products, and download the CSV.
-2. Run `php woo-to-wren.php woocommerce-export.csv wren-products.csv` on any computer with PHP.
-3. Read the report it writes (`wren-products-report.txt`), then import `wren-products.csv` here.
-
-It brings across names, SKUs, prices, sale prices and dates, stock, backorders, categories (as a tree, three levels at most), descriptions (from HTML into plain text) and variations (as choices). It also writes `wren-products-photos.csv`, listing each product's image addresses, for copying photos across.
-
-The report lists anything that doesn't fit. A variable product with **two attributes** (colour and size) has its choices combined into one option, like *Red / Large*. Grouped and external products are left out. WooCommerce's export has no web addresses, so they're made from product names, as WooCommerce does by default.
-
-Try it on a **staging copy** of the shop first.
+The release includes `tools/woo-to-wren.php`, which turns a WooCommerce product export into a Wren Shop import file, with photos, weights, two options and each product's old address. With WooCommerce's customers and orders too, it makes files for those. See [Moving from WooCommerce](Moving-from-WooCommerce).

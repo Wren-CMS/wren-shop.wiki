@@ -43,3 +43,11 @@ Once they're **signed in and their email is confirmed**, they see their price ac
 If they also have a discount code, or a product is [on sale](Adding-and-editing-products#sale-prices), they get whichever gives the lower price, never two at once, and they're told why.
 
 The discount comes off the goods, not delivery. Deleting a group puts its customers back on normal prices; past orders keep their group line.
+
+### Trade accounts
+
+A group can also have fixed prices on particular products, see prices without VAT, need a minimum order, pay its own ways (bank transfer for trade only, say), and take applications from customers. See [Trade accounts](Trade-accounts).
+
+### Customers from another shop
+
+**Customers → Import** brings customers across from another shop, keeping their WordPress passwords. See [Moving from WooCommerce](Moving-from-WooCommerce).

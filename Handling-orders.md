@@ -2,7 +2,11 @@
 
 **Orders** opens on **To do**: orders that need you, meaning unpaid ones and paid ones not yet sent or collected. Switch to **All orders** to see everything. The number beside Orders in the menu is how many are waiting.
 
-Every new order also emails you (see [Emails](Emails)).
+Every new order also emails you (see [Emails](Emails)). Each order shows the delivery method the customer chose (and the delivery zone, if any): see [Delivery](Delivery).
+
+Orders marked **Old shop** were [brought across from your old shop](Moving-from-WooCommerce#past-orders): a record only, never to do.
+
+For how the shop's doing, see **Orders → Reports** ([Reports](Reports)).
 
 ## How each kind of payment works
 

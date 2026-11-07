@@ -22,16 +22,20 @@ The checklist of what a shop needs before it takes real orders, each with a link
 
 ## Delivery
 
+**Postage and collection**:
 - **Offer UK delivery**, with a **Delivery price** (0 for free) and optionally **Free delivery on orders over** an amount. Free delivery is judged on the goods total before any discount.
 - **Offer free collection**, with **Collection details** (where and when) shown to customers who choose it.
 
 At least one of the two must be on.
+
+Below it: your own delivery's name and pricing (one price, by order value or by weight), **More ways to deliver** (next day, a courier, a second collection point) and **Zones** (postcodes that cost more or aren't offered a method). See [Delivery](Delivery).
 
 ## Payments
 
 - **PayPal**: customers pay on PayPal's site, by PayPal account or card. You need the **Client ID** and **Secret** of an app from developer.paypal.com. **Mode** is **Sandbox** (pretend money, for testing) or **Live** (real payments).
 - **Bank transfer**: account name, sort code and account number, and an optional note for customers. Customers see these after ordering, with the order number as the reference.
 - **Pay on collection**: only offered to customers collecting.
+- A [customer group](Trade-accounts#trade-settings-on-the-group) can have its own ways to pay, including one set up here but switched off for everyone else.
 - **Cancel unpaid bank transfers after** so many days (default 14; 0 = never). See [Handling orders](Handling-orders#unpaid-bank-transfers).
 
 ## Email
@@ -62,7 +66,7 @@ Your mail server's details, the address emails come from, and where new-order em
 
 **Proxy or CDN**: only if your site sits behind **Cloudflare** or another proxy or load balancer. The shop limits how often each visitor can try passwords or place orders; behind a proxy every visitor looks the same unless the shop knows to trust the proxy. For "another proxy", list its addresses. The section shows the address the shop sees you as, so you can check it works.
 
-**Look of the shop**: the shop copies your site's menu and theme every 10 minutes. **Refresh look** does it now. If it can't copy them, a note here says why (see [Troubleshooting](Troubleshooting#the-shop-looks-plain-or-has-lost-its-menu)). **Show the Wren Shop version in the footer** puts "Wren Shop 1.2.0" after Wren's own version.
+**Look of the shop**: the shop copies your site's menu and theme every 10 minutes. **Refresh look** does it now. If it can't copy them, a note here says why (see [Troubleshooting](Troubleshooting#the-shop-looks-plain-or-has-lost-its-menu)). **Show the Wren Shop version in the footer** puts "Wren Shop 1.3.0" after Wren's own version.
 
 **Theme licences**: the public key Wren uses to check licences, for shops [selling Wren themes](Selling-themes-and-downloads).
 
