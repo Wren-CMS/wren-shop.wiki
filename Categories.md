@@ -6,7 +6,8 @@ Find them under **Products → Categories**.
 
 A category can go inside another, up to three levels, for example **Cars › SRX2 › Spares**. In the shop:
 
-- The menu shows the top-level categories. One with others inside it opens a dropdown listing them (and the ones inside those). On a phone, the menu folds behind a **Categories** button and the lists open in place.
+- On a computer, the categories are in a card of their own down the left of the shop, beside the products, in your theme's card style. It lists every top-level category and the ones inside the category you're in; a shop with 15 categories or fewer shows them all. It stays in view as you scroll.
+- On phones and tablets, and if you choose **Along the top** under [Settings → Shop](Settings-reference#shop), the categories are a menu along the top instead: one with others inside it opens a dropdown listing them (and the ones inside those), and on a phone the menu folds behind a **Categories** button with the lists opening in place.
 - A category's page shows everything in it **and in the categories inside it**, with buttons at the top to narrow it down.
 - Breadcrumbs show the whole path: Home › Shop › Cars › SRX2 › Spares.
 

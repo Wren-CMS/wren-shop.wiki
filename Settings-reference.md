@@ -12,6 +12,8 @@ The checklist of what a shop needs before it takes real orders, each with a link
 
 **Products per page**: how many products the shop, each category and search results show at a time (6 to 96; 24 to start with).
 
+**Categories menu**: **Down the side, in a card of its own** (to start with), or **Along the top**. On phones and tablets the categories are along the top either way. See [Categories](Categories).
+
 **Search: words that mean the same**: synonyms for the shop's search, one group a line, like `alloy = aluminium = alu`. See [Search](Search).
 
 **Customer accounts**: let customers create accounts and sign in. See [Customer accounts and groups](Customer-accounts-and-groups).

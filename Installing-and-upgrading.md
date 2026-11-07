@@ -53,7 +53,7 @@ The shop's version number shows at the bottom of **Settings → Advanced**, and 
 
 **Upgrading to 1.2** needs nothing more: your products, categories, orders and customers are kept as they are, and the new features (categories inside categories, SKUs, sale prices, backorders, import and export, search and invoices) are there to use when you want them.
 
-**Upgrading to 1.3** is the same: everything is kept, and a shop with one delivery price looks exactly as it did. The new features ([two options](Adding-and-editing-products#options-sizes-colours-and-so-on), [delivery methods and zones](Delivery), [trade accounts](Trade-accounts), [photo import](Importing-photos), [moving from WooCommerce](Moving-from-WooCommerce), related products and [reports](Reports)) are there to use when you want them. If your site is behind Cloudflare with **Proxy or CDN: Cloudflare** switched on, upgrade as soon as you can: earlier versions showed an error page with that setting on.
+**Upgrading to 1.3** is the same: everything is kept. From 1.3.2, on a computer, the categories are in a card down the side of the shop; to keep them along the top, choose **Along the top** under **Settings → Shop → Categories menu** ([more](Categories)). The new features ([two options](Adding-and-editing-products#options-sizes-colours-and-so-on), [delivery methods and zones](Delivery), [trade accounts](Trade-accounts), [photo import](Importing-photos), [moving from WooCommerce](Moving-from-WooCommerce), related products and [reports](Reports)) are there to use when you want them. If your site is behind Cloudflare with **Proxy or CDN: Cloudflare** switched on, upgrade as soon as you can: earlier versions showed an error page with that setting on.
 
 ## Servers that aren't Apache or LiteSpeed
 
