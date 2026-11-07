@@ -59,6 +59,12 @@ With [customer groups](Customer-accounts-and-groups), **Group prices** gives eac
 
 The product page shows **You might also like** underneath: up to 8 products you choose, or, if you choose none, others from the same category. Open **Related products** and type their SKUs or web addresses, separated by commas, in the order to show them (suggestions appear as you type). Hidden products never show.
 
+## Tags
+
+**Tags** are other words a product should be found by that aren't in its name or description: *brushless, 2S, short course*, or *gift idea*. Type them under the description, separated by commas; tags you've already used are listed underneath, one tap to add. Up to 20 on a product.
+
+[Search](Search) finds products by their tags (and [synonyms](Search#words-that-mean-the-same) work on them). To show them to customers too, tick **Show tags on product pages** under **Settings → Shop**: each tag is then a link to a page of everything with that tag. Tags no product uses any more disappear by themselves. The spreadsheet has a `tags` column.
+
 ## Finding a product
 
 **Products → All products** shows 50 at a time, newest first. Once you have more than ten products there's a search box and filters:

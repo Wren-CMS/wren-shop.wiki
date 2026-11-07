@@ -57,7 +57,7 @@ Only the products file is needed; add the others you have. It writes `wren.csv` 
 - orders still pending or on hold, which aren't real orders yet;
 - product addresses in the sitemap that match no product, and products the sitemap doesn't have.
 
-What it brings across: names, SKUs, prices, sale prices and dates, stock, backorders, weights, categories (as a tree, three levels at most), descriptions (from HTML into plain text), variations as choices (two attributes as two options; a variation for "any" size becomes one per size), photo addresses, and each product's old address.
+What it brings across: names, SKUs, prices, sale prices and dates, stock, backorders, weights, categories (as a tree, three levels at most), descriptions (from HTML into plain text), variations as choices (two attributes as two options; a variation for "any" size becomes one per size), photo addresses, tags, and each product's old address.
 
 ## 3. Import, in this order
 

@@ -50,6 +50,7 @@ Only the columns you need have to be there, in any order.
 | `photos` | Photo web addresses, separated by `\|`, fetched after the import: see [Importing photos](Importing-photos). |
 | `old_url` | The product's address in your old shop, like `/product/wishbone-front/`, for [redirects](Moving-from-WooCommerce#4-redirect-the-old-addresses). |
 | `related` | Up to 8 [related products](Adding-and-editing-products#related-products), by SKU or web address, separated by `\|`. |
+| `tags` | The product's [tags](Adding-and-editing-products#tags), separated by `\|` or commas, like `brushless \| 2S`. `-` clears them. |
 | `description` | As in the product form. |
 
 Photos can come in by web address (the `photos` column), or as a zip: see [Importing photos](Importing-photos).

@@ -9,14 +9,14 @@ It's made for UK businesses, from a handful of products to a few thousand parts:
 - [Importing and exporting products](Importing-and-exporting-products): spreadsheets for price and stock updates
 - [Importing photos](Importing-photos): a zip of photos named by SKU, or photo web addresses in the spreadsheet
 - [Handling orders](Handling-orders): taking payment, sending or handing over orders, packing slips, cancelling and refunds
-- [Reports](Reports): sales by month, best sellers and categories
+- [Reports](Reports): sales by month, best sellers and categories, and what customers search for
 - [Delivery](Delivery): delivery methods, prices by weight or order value, and postcode zones
 - [Invoices](Invoices): VAT invoices and receipts for paid orders
 - [Discount codes](Discount-codes): money off or free delivery, with limits and dates
 - [Selling themes and downloads](Selling-themes-and-downloads): Wren themes licensed per website, and other downloads
 - [Customer accounts and groups](Customer-accounts-and-groups): accounts, and special prices for resellers or trade customers
 - [Trade accounts](Trade-accounts): fixed trade prices, prices without VAT, minimum orders and trade applications
-- [Search](Search): the shop's search box, and words that mean the same
+- [Search](Search): the search box, spelling mistakes, suggestions as you type, filters, and words that mean the same
 - [Privacy and exports](Privacy-and-exports): spreadsheets for your bookkeeping, and requests from customers about their data
 
 ## Setting up

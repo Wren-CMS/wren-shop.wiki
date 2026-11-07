@@ -9,6 +9,8 @@ The invoice opens in a new tab. **Print or save as PDF** uses the browser's own 
 
 It's there once the order is **paid**, and stays for refunded orders, marked **REFUNDED**.
 
+With a logo uploaded under **Settings → Business and VAT**, it's at the top of the invoice (and of packing slips). Without one, they start with the title.
+
 ## A VAT invoice
 
 For an order placed while the shop was VAT-registered (**Settings → Business and VAT**), it has everything a full UK VAT invoice needs:

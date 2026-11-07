@@ -37,7 +37,7 @@ If PayPal ever says it took a payment for an order that had just been cancelled,
 
 ### Packing slips
 
-**Print packing slip** on an order opens a page with the order number, delivery address, items with tick boxes (and SKUs, if you use them) and the customer's note, and no prices. Items that were [on backorder](Adding-and-editing-products#backorders) when ordered say so. Press **Print**.
+**Print packing slip** on an order opens a page with the order number, delivery address, items with tick boxes (and SKUs, if you use them) and the customer's note, and no prices. Your [logo](Settings-reference#business-and-vat) goes at the top, if you've uploaded one. Items that were [on backorder](Adding-and-editing-products#backorders) when ordered say so. Press **Print**.
 
 ### Invoices
 

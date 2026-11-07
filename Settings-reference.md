@@ -14,7 +14,13 @@ The checklist of what a shop needs before it takes real orders, each with a link
 
 **Categories menu**: **Down the side, in a card of its own** (to start with), or **Along the top**. On phones and tablets the categories are along the top either way. See [Categories](Categories).
 
+**Show tags on product pages**: off to start with. Search finds [tags](Adding-and-editing-products#tags) either way; with this on, they're also links on product pages, each to a page of products with that tag.
+
 **Search: show the search box**: once the shop has 12 or more products (to start with), always, or never. See [Search](Search).
+
+**Search: suggest as customers type**: products and categories in a list under the search box. On to start with. See [Search](Search#suggestions-as-you-type).
+
+**Search: keep a log**: what customers search for and how many products each search found, by day, never who searched, kept 12 months, for the [search report](Reports#what-customers-search-for). On to start with.
 
 **Search: words that mean the same**: synonyms for the shop's search, one group a line, like `alloy = aluminium = alu`. See [Search](Search).
 
@@ -49,6 +55,8 @@ Your mail server's details, the address emails come from, and where new-order em
 ## Business and VAT
 
 **Your business**: business name, email for customers, and address. Shown at checkout, on orders, in emails and on invoices. UK law expects online sellers to give these.
+
+**Logo**: a picture of your logo (PNG, JPEG, WebP or SVG) for the top of [receipts, VAT invoices](Invoices) and [packing slips](Handling-orders#packing-slips). A large picture is made smaller; an SVG with scripts or links to other files in it is refused. **Remove the logo** takes it off.
 
 **Terms, returns and privacy**: links to your pages for these, usually Wren pages like `/terms`.
 - With terms or returns set, customers tick to say they've read them before paying.
