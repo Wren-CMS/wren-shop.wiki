@@ -1,4 +1,4 @@
-Once a shop has **12 or more products**, a search box appears in the shop's menu. Smaller shops don't need one, so it stays out of the way. The search page itself, `/shop/search`, always works.
+Once a shop has **12 or more products**, a search box appears: at the top of the categories card on a computer, and in the shop's menu on phones and tablets (or everywhere, if the categories are [along the top](Categories)). Smaller shops don't need one, so it stays out of the way. To show it from the start, or never, choose under **Settings → Shop → Search**, *Show the search box*. The search page itself, `/shop/search`, always works.
 
 ## What it finds
 

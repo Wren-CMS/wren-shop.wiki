@@ -14,6 +14,8 @@ The checklist of what a shop needs before it takes real orders, each with a link
 
 **Categories menu**: **Down the side, in a card of its own** (to start with), or **Along the top**. On phones and tablets the categories are along the top either way. See [Categories](Categories).
 
+**Search: show the search box**: once the shop has 12 or more products (to start with), always, or never. See [Search](Search).
+
 **Search: words that mean the same**: synonyms for the shop's search, one group a line, like `alloy = aluminium = alu`. See [Search](Search).
 
 **Customer accounts**: let customers create accounts and sign in. See [Customer accounts and groups](Customer-accounts-and-groups).
